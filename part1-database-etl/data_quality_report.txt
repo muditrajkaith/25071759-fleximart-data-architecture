@@ -1,0 +1,27 @@
+DATA QUALITY REPORT - FLEXIMART ETL
+========================================
+
+CUSTOMERS
+Records read                : 26
+Duplicates removed          : 1
+Missing emails handled      : 5
+Records loaded successfully : 25
+
+PRODUCTS
+Records read                : 20
+Duplicates removed          : 0
+Missing prices handled      : 3
+Missing stock handled       : 1
+Records loaded successfully : 20
+
+SALES
+Records read                : 41
+Duplicates removed          : 1
+Rows dropped (missing keys) : 5
+
+ORDERS & ORDER ITEMS
+Orders created              : 35
+Order items created         : 35
+
+========================================
+ETL STATUS: COMPLETED SUCCESSFULLY
